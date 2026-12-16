@@ -7,7 +7,7 @@ configuration:
   prefetch: viewport
   analytics:
     provider: plausible
-  locale: en-US
+  locale: ru-RU
   baseUrl: doctoralisa.github.io/methylation_wiki
   ignorePatterns:
     - private
